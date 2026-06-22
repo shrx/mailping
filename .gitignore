@@ -1,0 +1,18 @@
+# Secrets & generated key material
+# The firmware's public keys (keys.h) and the receiver's private keys
+# (keys_private.json) are a matched pair produced together by keygen.py.
+# They are intentionally not committed: run keygen.py to make a fresh set
+# (see README). keys_private.json and the FindMy session are secret.
+keys_private.json
+firmware/keys.h
+receiver/account.json
+receiver/state.json
+*.pem
+
+# Vendored toolchain / SDK (download separately, see README)
+vendor/
+
+# Build output
+firmware/_build/
+__pycache__/
+*.pyc
